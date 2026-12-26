@@ -1,0 +1,32 @@
+{
+  "vendors": [
+    {
+      "name": "Example Shop",
+      "country": "France",
+      "shippingRegions": [
+        "Europe"
+      ],
+      "shopType": "online",
+      "description": "A shop that doesn't exist",
+      "url": "https://v1.example",
+      "logo": "",
+      "nostrUrl": "",
+      "xUrl": "",
+      "featured": true
+    },
+    {
+      "name": "Sample Store",
+      "country": "Spain",
+      "shippingRegions": [
+        "Europe"
+      ],
+      "shopType": "online",
+      "description": "A shop that doesn't exist",
+      "url": "https://v2.example",
+      "logo": "",
+      "nostrUrl": "",
+      "xUrl": "",
+      "featured": false
+    }
+  ]
+}

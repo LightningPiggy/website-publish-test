@@ -1,0 +1,26 @@
+---
+// A small one, only for this test copy.
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/700.css';
+import '../styles/global.css';
+const { title, description = '' } = Astro.props as { title: string; description?: string; [more: string]: unknown };
+const pages = [['/', 'Home'], ['/news/', 'News'], ['/community/wild/', 'In the Wild'], ['/community/credits/', 'Credits'], ['/market/', 'Market']];
+---
+
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{title} | Test copy</title>
+    <meta name="description" content={description} />
+  </head>
+  <body class="min-h-screen flex flex-col bg-white">
+    <p class="bg-yellow text-gray-900 text-center text-sm font-bold px-4 py-2">This is a test copy. Everything on it is made up. The real website is <a href="https://lightningpiggy.com/" class="underline">lightningpiggy.com</a>.</p>
+    <nav class="max-w-6xl w-full mx-auto px-4 py-4 flex flex-wrap gap-x-6 gap-y-2">
+      {pages.map(([href, name]) => <a href={href} class="font-semibold text-gray-900 hover:text-pink">{name}</a>)}
+    </nav>
+    <main id="main-content" class="flex-1"><slot /></main>
+  </body>
+</html>

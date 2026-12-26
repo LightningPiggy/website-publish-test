@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import fs from 'node:fs';
+import path from 'node:path';
+
+// Curated gallery: the hand-picked images uploaded through the admin tool
+// (public/images/wild). Newest first, as the admin numbers them in sequence.
+const wildDir = path.join(process.cwd(), 'public/images/wild');
+const images = fs.existsSync(wildDir)
+  ? fs
+      .readdirSync(wildDir)
+      .filter((f: string) => /\.(jpe?g|png|webp|gif)$/i.test(f))
+      .sort()
+      .reverse()
+      .map((f: string) => `/images/wild/${f}`)
+  : [];
+---
+
+<BaseLayout
+  title="In the Wild"
+  metaTitle="In the Wild: Community Builds and Sightings"
+  description="Lightning Piggy builds and sightings from around the world: a curated photo gallery of community piggies plus the latest image posts from Nostr."
+>
+  <section class="py-8 md:py-12">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <header class="mb-8">
+        <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">In the Wild</h1>
+        <p class="text-lg text-gray-600">
+          The Vogue of piggy banks: showcase your creations here to help inspire other builders.
+          Whether your Lightning Piggy is 3D printed or handmade, every unique build adds to the
+          creativity of the community.
+        </p>
+      </header>
+
+      <!-- Curated gallery (uniform grid, CSS-only lightbox) -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+        {images.map((src, i) => (
+          <div class="gallery-item">
+            <input type="checkbox" id={`lightbox-${i}`} class="lightbox-toggle hidden" />
+            <label for={`lightbox-${i}`} class="cursor-pointer block">
+              <img
+                src={src}
+                alt={`Community-built Lightning Piggy, photo ${i + 1}`}
+                class="w-full aspect-square object-cover object-center rounded-lg hover:opacity-90 transition-opacity"
+                loading={i < 3 ? 'eager' : 'lazy'}
+              />
+            </label>
+            <label for={`lightbox-${i}`} class="lightbox-overlay">
+              <img
+                src={src}
+                alt={`Community-built Lightning Piggy, photo ${i + 1}`}
+                class="max-w-[90vw] max-h-[90vh] object-contain rounded-lg shadow-2xl"
+                loading="lazy"
+              />
+            </label>
+          </div>
+        ))}
+      </div>
+
+    </div>
+  </section>
+
+  <style>
+    /* Curated grid: CSS-only lightbox (checkbox toggle), as the original page had */
+    .lightbox-overlay {
+      position: fixed; inset: 0; z-index: 50; display: none;
+      align-items: center; justify-content: center;
+      background: rgba(0, 0, 0, 0.85); cursor: pointer;
+    }
+    .lightbox-toggle:checked ~ .lightbox-overlay { display: flex; }
+  </style>
+</BaseLayout>

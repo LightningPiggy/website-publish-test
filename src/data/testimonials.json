@@ -1,0 +1,18 @@
+{
+  "testimonials": [
+    {
+      "name": "Tess Tester",
+      "profilePic": "",
+      "quote": "This quote is made up.",
+      "sourcePlatform": "other",
+      "sourceUrl": "https://t1.example/post"
+    },
+    {
+      "name": "Quentin Quote",
+      "profilePic": "",
+      "quote": "So is this one.",
+      "sourcePlatform": "other",
+      "sourceUrl": "https://t2.example/post"
+    }
+  ]
+}

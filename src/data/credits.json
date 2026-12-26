@@ -1,0 +1,128 @@
+{
+  "coreTeam": [
+    {
+      "name": "Percy Testpig",
+      "url": "https://percy.example",
+      "avatar": "/images/profiles/test-percy.jpg",
+      "isBitcoinKid": false,
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": "",
+      "contribution": "Made up for the test"
+    },
+    {
+      "name": "Hattie Placeholder",
+      "url": "https://hattie.example",
+      "avatar": "/images/profiles/test-hattie.jpg",
+      "isBitcoinKid": false,
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": "",
+      "contribution": "Made up for the test"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Otto Sample",
+      "url": "https://otto.example",
+      "avatar": "/images/profiles/test-otto.jpg",
+      "isBitcoinKid": false,
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": "",
+      "contribution": "Made up for the test",
+      "kind": "person"
+    },
+    {
+      "name": "Dora Dummy",
+      "url": "https://dora.example",
+      "avatar": "",
+      "isBitcoinKid": false,
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": "",
+      "contribution": "Made up for the test",
+      "kind": "person"
+    },
+    {
+      "name": "Max Mockup",
+      "url": "https://max.example",
+      "avatar": "",
+      "isBitcoinKid": false,
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": "",
+      "contribution": "Made up for the test",
+      "kind": "person"
+    }
+  ],
+  "specialThanks": [],
+  "bitcoinKids": [
+    {
+      "name": "Made-up Kid",
+      "url": "",
+      "avatar": "",
+      "isBitcoinKid": true,
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": "",
+      "contribution": "Made up for the test"
+    }
+  ],
+  "communitySupporters": [
+    {
+      "name": "Example Supporter",
+      "description": "Made up",
+      "url": "https://supporter.example",
+      "logo": "",
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": "",
+      "kind": "person"
+    }
+  ],
+  "educationPartners": [
+    {
+      "name": "Example School",
+      "description": "A school that doesn't exist",
+      "url": "https://school.example",
+      "logo": "",
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": ""
+    }
+  ],
+  "technologyPartners": [
+    {
+      "name": "Example Tech",
+      "description": "Software that doesn't exist",
+      "url": "https://tech.example",
+      "logo": "",
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": ""
+    }
+  ],
+  "appearances": [
+    {
+      "name": "Example Conference",
+      "description": "Never took place",
+      "url": "https://conference.example",
+      "logo": "",
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": ""
+    }
+  ],
+  "inTheNews": [
+    {
+      "name": "The Example Gazette",
+      "description": "Never printed",
+      "url": "https://gazette.example",
+      "logo": "",
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": ""
+    }
+  ]
+}

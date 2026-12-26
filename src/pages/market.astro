@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import VendorCard from '../components/ui/VendorCard.astro';
+import vendorsData from '../data/vendors.json';
+const { vendors = [] } = vendorsData as { vendors: any[] };
+---
+
+<BaseLayout title="Market" description="Made-up shops.">
+  <section class="py-12 max-w-6xl mx-auto px-4">
+    <h1 class="text-4xl font-bold mb-8">Market</h1>
+    <div class="grid md:grid-cols-2 gap-6">{vendors.map(vendor => <VendorCard vendor={vendor} />)}</div>
+  </section>
+</BaseLayout>
