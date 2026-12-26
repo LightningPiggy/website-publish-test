@@ -1,17 +1,7 @@
 {
   "coreTeam": [
     {
-      "name": "Percy Testpig",
-      "url": "https://percy.example",
-      "avatar": "/images/profiles/test-percy.jpg",
-      "isBitcoinKid": false,
-      "nostrUrl": "",
-      "xUrl": "",
-      "githubUrl": "",
-      "contribution": "Made up for the test"
-    },
-    {
-      "name": "Hattie Placeholder",
+      "name": "Hattie Placeholder TTTTT",
       "url": "https://hattie.example",
       "avatar": "/images/profiles/test-hattie.jpg",
       "isBitcoinKid": false,
@@ -19,6 +9,16 @@
       "xUrl": "",
       "githubUrl": "",
       "contribution": "Made up for the test"
+    },
+    {
+      "name": "Percy Testpig PPPPIIIIGG",
+      "url": "https://percy.example",
+      "avatar": "/images/profiles/test-percy.jpg",
+      "isBitcoinKid": false,
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": "",
+      "contribution": "Made up for the test ADFASDFASDFASDF"
     }
   ],
   "contributors": [
@@ -41,7 +41,7 @@
       "nostrUrl": "",
       "xUrl": "",
       "githubUrl": "",
-      "contribution": "Made up for the test",
+      "contribution": "My first test publish",
       "kind": "person"
     },
     {
