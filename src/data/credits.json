@@ -24,7 +24,7 @@
   "contributors": [
     {
       "name": "Otto Sample",
-      "url": "https://otto.example",
+      "url": "https://otto-trial.example/",
       "avatar": "/images/profiles/test-otto.jpg",
       "isBitcoinKid": false,
       "nostrUrl": "",
@@ -54,6 +54,17 @@
       "githubUrl": "",
       "contribution": "Made up for the test",
       "kind": "person"
+    },
+    {
+      "name": "Trial Person",
+      "url": "https://trial-person.example",
+      "avatar": "/images/logos/trial-person-f67ee6fae31d1712.png",
+      "isBitcoinKid": false,
+      "nostrUrl": "",
+      "xUrl": "",
+      "githubUrl": "",
+      "contribution": "Edited in the admin",
+      "kind": "person"
     }
   ],
   "specialThanks": [],
@@ -66,7 +77,7 @@
       "nostrUrl": "",
       "xUrl": "",
       "githubUrl": "",
-      "contribution": "Made up for the test"
+      "contribution": "A made-up text, changed in RT for the trial"
     }
   ],
   "communitySupporters": [
